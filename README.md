@@ -50,6 +50,7 @@ When the push button is released, `P1.2` becomes LOW. The microcontroller makes 
 
 ## Algorithm
 
+ 
 1. Start the system.
 2. Initialize the input and output pins.
 3. Configure `P1.2` as the push-button input.
