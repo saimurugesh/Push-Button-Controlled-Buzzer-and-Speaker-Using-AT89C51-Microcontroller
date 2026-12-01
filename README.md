@@ -140,7 +140,7 @@ void main(void)
 - Doorbell circuits
 - Industrial fault indicators
 - Vehicle alert systems
-- Patient assistance systems
+- Patient assistance systems 
 
 ## Result
 
